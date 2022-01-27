@@ -4,7 +4,7 @@
 ## Routing and DMZ Architecture
 ![Architecture](https://github.com/TannerWeinacker/Network-Security-Controls/blob/857a82d784652ce4fecd507ab9e7f4bafca29b80/routing&dmz_architecture.PNG)
 SOURCE: DEVIN PADEN
-## VYOS Setuo
+## VYOS Setup
 * [[ VYOS ]]
 ## SYSLOG Setup
 * [[SYSLOG Setup]]

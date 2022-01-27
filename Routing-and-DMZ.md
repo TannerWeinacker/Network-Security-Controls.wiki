@@ -2,3 +2,9 @@
 ## Reflection 
 * In this lab, I was tasked with networking all of our systems including, a firewall, A logging system, A management system, a web server, and a test server. I have set up plenty of VMs in my day and even created a script to do the normal steps such as adding a user, adding it to sudo group, and giving it a password. I experienced no problems with this lab at all, it was all laid out nicely and the Architecture design was a big help in understanding the networking.
 ## Routing and DMZ Architecture
+![Architecture](https://github.com/TannerWeinacker/Network-Security-Controls/blob/857a82d784652ce4fecd507ab9e7f4bafca29b80/routing&dmz_architecture.PNG)
+SOURCE: DEVIN PADEN
+## VYOS Setuo
+* [[ VYOS ]]
+## SYSLOG Setup
+* [[SYSLOG Setup]]

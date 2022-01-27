@@ -13,4 +13,13 @@
 * _set protocols static route 0.0.0.0/0 next-hop 10.0.17.2_
 * _set system name-server 10.0.17.2_
 * COMMIT, SAVE, and EXIT
-
+## Configuring NAT and DNS Forwarding
+### NAT Source Rules
+* _set nat source rule 10 description "NAT FROM DMZ to WAN"_
+* _set nat source rule 10 outbound-interface eth0_
+* _set nat source rule 10 source address 172.16.50.0/29_
+* _set nat source rule 10 translation address masquerade_
+### DNS Forwarding
+* _set service dns forwarding listen-address 172.16.50.2_
+* _set service dns forwarding allow-from 172.16.50.0/29_
+* _set service dns forwarding system_

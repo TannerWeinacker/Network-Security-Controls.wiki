@@ -2,7 +2,7 @@
 In this lab we were tasked with configuring and deploying Graylog, a logging and management software used along side with Elasticsearch, and MongoDB. Following a very helpful guide, aiding us through the entire process made the lab quite simple. Luckily there were no error that were presented
 # Installing Graylog
 ### Installing Java
-* sudo yum install java-<version_number>-openjdk-headless.x86_64
+* `sudo yum install java-<version_number>-openjdk-headless.x86_64`
 * For this lab we used version 11
 * One thing to note about java version is log4j, in this case, I have been assured by our professor that this is post vulnerability.
 ## Installing MongoDB
@@ -17,8 +17,8 @@ In this lab we were tasked with configuring and deploying Graylog, a logging and
 * Next you will want to install mongodb _sudo yum install mongodb-org_
 * Then, reload dameon, enable the service, and start the service
 ## Installing Elasticsearch
-* First install the the GPG key _rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch_
-* Next create and configure the _/etc/yum.repos.d/elasticsearch.repo_
+* First install the the GPG key `rpm --import https://artifacts.elastic.co/GPG-KEY-elasticsearch`
+* Next create and configure the `/etc/yum.repos.d/elasticsearch.repo`
 * Add the following contents
 >* [elasticsearch-7.x]
 >* name=Elasticsearch repository for 7.x packages
@@ -38,8 +38,8 @@ In this lab we were tasked with configuring and deploying Graylog, a logging and
 * Reload daemon, enable service, restart service
 ## Installing Graylog
 * Install graylog using the following command _sudo rpm -Uvh https://packages.graylog2.org/repo/packages/graylog-4.2-repository_latest.rpm_
-* _sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins_
-* In the _/etc/graylog/server/server.conf_ file you will need to edit the password_secret and the root_password_sha2
+* `sudo yum install graylog-server graylog-enterprise-plugins graylog-integrations-plugins graylog-enterprise-integrations-plugins`
+* In the `/etc/graylog/server/server.conf` file you will need to edit the password_secret and the root_password_sha2
 * For the root_password_sha2 enter the following command _echo -n "Enter Password: " && head -1 </dev/stdin | tr -d '\n' | sha256sum | cut -d" " -f1_
 * For the Password_seret enter __
 * Reload daemon, enable service, restart service

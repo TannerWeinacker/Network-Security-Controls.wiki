@@ -10,3 +10,5 @@
 * To test, create a log using `logger -t test whattimeisit` then `cat /var/log/messages | grep whattimeisit`
 ## Changing the time format on log01
 * Do the same exact thing as the other two machines
+## Verify and check that graylog is getting the time update
+* Graylog should do this automatically and you will be able to check by adding +5 to the current time EST

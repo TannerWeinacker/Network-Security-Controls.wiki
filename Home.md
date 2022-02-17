@@ -3,3 +3,4 @@ Welcome to the Network-Security-Controls wiki!
 * [[Syslog on Log1]]
 * [[Graylog]]
 * [[Standardizing Time]]
+* [[RIP and Network Firewalls]]

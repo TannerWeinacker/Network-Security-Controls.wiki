@@ -4,3 +4,4 @@ Welcome to the Network-Security-Controls wiki!
 * [[Graylog]]
 * [[Standardizing Time]]
 * [[RIP and Network Firewalls]]
+* [[Firewall traffic & Windows Logging]]

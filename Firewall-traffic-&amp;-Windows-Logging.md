@@ -1,7 +1,8 @@
 # Reflection
 
 ## ssh service config
-
+`set service ssh listen-address '172.16.150.2'`  
+`set service ssh loglevel 'verbose'`  
 ## System syslog config
 ### Firewall01
 When creating system syslog firewall rules, it is important to look at what you are wanting to be logged. For example in the use case below, we created a set of rules from the host 172.16.200.10 that collected kernal level debug logs in an octet format from port 1514.

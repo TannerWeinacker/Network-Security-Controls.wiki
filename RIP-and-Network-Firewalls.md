@@ -1,6 +1,19 @@
 # Reflection
 There was not a lot of trouble for this lab, figuring out the firewall rules whether the use of destination or source was the most challenging aspect. It involved a little more thinking but nothing super challening.
 
+# Exporting firewall config
+`show config commands | grep -v "syslog globalb\:ntp\|login\:console\:config\|hw-id\|loopback\|conntrack"`
+
+# RIP Config
+## Enabling on fw01 LAN
+* On eth2(LAN) advertise the DMZ Network  
+`set protocols rip interface eth2`  
+`set protocols rip network 172.16.50.0/29`
+## Enabling on fw-mgmt LAN
+* On eht0(LAN) advertise the MGMT network
+`set protocols rip interface eth0`
+`set protocols rip netwokr 172.16.200.0/28`
+
 # Interface Commands
 `set interfaces ethernet eth0 address '10.0.17.144/24'`  
 `set interfaces ethernet eth0 description 'SEC350-WAN'`

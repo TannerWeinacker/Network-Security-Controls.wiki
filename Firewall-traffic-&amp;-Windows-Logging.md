@@ -28,7 +28,37 @@ Checking to make sure the time and source is set
 > we43tm /query /source
 
 ## Installing ADDS and DNS services through powershell
+The following command will show you the history of all PowerShell sessions on the local machine.  
+`(Get-PSReadLineOption).historysavepath`
 ### Installing ADDS
+`Install-WindowsFeature -name AD-Domain-Services -IncludeMangementTools`  
+Once that is installed, enter the following command  
+`install-ADDSDomainController -DomainName bojack.local -Credentials (Get-Credential)`
+### Installing DNS Services
 
 ## Winbeatlog
-* 
+On Graylog `System > Inputs > Select Beats > Launch new input`  
+The config will be as follows  
+>bind_address: 0.0.0.0  
+>no_beats_prefix: false  
+>number_worker_threads: 2  
+>override_source: <empty>  
+>port: 5044  
+>recv_buffer_size: 1048576  
+>tcp_keepalive: false  
+>tls_cert_file: <empty>  
+>tls_client_auth: disabled  
+>tls_client_auth_cert_file: <empty>  
+>tls_enable: false  
+>tls_key_file: <empty>  
+>tls_key_password:********  
+
+## Sidecars
+
+On Graylog go to System > Sidecars > New Collector Configuration  
+Enter the following  
+> 
+>
+>
+>
+>

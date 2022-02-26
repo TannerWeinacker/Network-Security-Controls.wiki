@@ -54,11 +54,34 @@ The config will be as follows
 >tls_key_password:********  
 
 ## Sidecars
+On Graylog go to System > Sidecars > create or resue a toke fro the graylog-sidecar user  
+Create a token and name it for Windows  
+There will be a token displayed, copy that in a secure location and keep it for later use  
+## Install Sidecar
+`wget https://github.com/Graylog2/collector-sidecar/releases/download/1.1.0/graylog_sidecar_installer_1.1.0-1.exe -o sidecar.exe
+dir`  
+Run the sidecar executable, assign it to your server, and give it the token that was created earlier  
+`./sidecar.exe /S -SERVERURL=http://log01:9000/api -APITOKEN=yourapitoken`  
+Install and Start the Service  
+`./graylog-sidecar.exe -service install`  
+`./graylog-sidecar.exe -service start`  
 
+### Create a new collector for sidecar
 On Graylog go to System > Sidecars > New Collector Configuration  
 Enter the following  
-> 
->
->
->
->
+> fields_under_root: true  
+>fields.collector_node_id: ${sidecar.nodeName}  
+>fields.gl2_source_collector: ${sidecar.nodeId}  
+
+>output.logstash:  
+>   hosts: ["log01:5044"]  
+>path:  
+>  data: C:\Program Files\Graylog\sidecar\cache\winlogbeat\data  
+>  logs: C:\Program Files\Graylog\sidecar\logs  
+>tags:  
+> - windows  
+>winlogbeat:  
+>  event_logs:  
+> - name: security  
+
+Apply WinlogBeat Config and start the process  

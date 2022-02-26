@@ -1,5 +1,5 @@
 # Reflection
-
+Fortunately, nothing in this lab cause any problems, it was pretty straightforward to set up and the following journal should convey the process nicely. 
 ## ssh service config
 `set service ssh listen-address '172.16.150.2'`  
 `set service ssh loglevel 'verbose'`  

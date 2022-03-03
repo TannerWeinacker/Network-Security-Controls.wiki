@@ -12,7 +12,7 @@ There was not a lot of trouble for this lab, figuring out the firewall rules whe
 ## Enabling on fw-mgmt LAN
 * On eht0(LAN) advertise the MGMT network
 `set protocols rip interface eth0`
-`set protocols rip netwokr 172.16.200.0/28`
+`set protocols rip network 172.16.200.0/28`
 
 # Interface Commands
 `set interfaces ethernet eth0 address '10.0.17.144/24'`  

@@ -8,3 +8,5 @@ SOURCE: DEVIN PADEN
 * [[ VYOS ]]
 ## SYSLOG Setup
 * [[SYSLOG Setup]]
+## DHCP on Ubuntu
+https://ubuntu.com/server/docs/network-dhcp

@@ -23,4 +23,5 @@ Once done, remember to enter the following command!
 * sudo chsh -s /bin/bash username  
 ## ssh-keygen
 * On your rw01 machine, use the id_rsa.pub key and send it on over to jump. I did this by copying the key to my mgmt1 machine and then copying it into the jumpbox.  
-_NOTE_ On Windows use this [Link](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement) to generate a ssh key
+_NOTE_ On Windows use this [Link](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement) to generate a ssh key  
+If there is a problem with ssh known keys, you can just `rm /.ssh/known_keys`

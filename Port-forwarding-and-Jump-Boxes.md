@@ -21,3 +21,6 @@ Once done, remember to enter the following command!
 * usermod -aG sudo username  
 * If the user was made in the bin/sh make sure to change this. This will allow you to use arrow keys and other useful things  
 * sudo chsh -s /bin/bash username  
+## ssh-keygen
+* On your rw01 machine, use the id_rsa.pub key and send it on over to jump. I did this by copying the key to my mgmt1 machine and then copying it into the jumpbox.  
+_NOTE_ On Windows use this [Link](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement) to generate a ssh key

@@ -9,4 +9,5 @@ SOURCE: DEVIN PADEN
 ## SYSLOG Setup
 * [[SYSLOG Setup]]
 ## DHCP on Ubuntu
-https://ubuntu.com/server/docs/network-dhcp
+https://ubuntu.com/server/docs/network-dhcp  
+DHCP Logging https://nxlog.co/documentation/nxlog-user-guide/dhcpd.html  

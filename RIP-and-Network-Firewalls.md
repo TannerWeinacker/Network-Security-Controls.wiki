@@ -145,6 +145,7 @@ There was not a lot of trouble for this lab, figuring out the firewall rules whe
 `set firewall name WAN-TO-LAN enable-default-log`  
 > set firewall name WAN-TO-LAN rule 1 action 'accept'  
 > set firewall name WAN-TO-LAN rule 1 state established 'enable'  
+# MGMT Firewall
 
 
 

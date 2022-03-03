@@ -89,6 +89,7 @@ There was not a lot of trouble for this lab, figuring out the firewall rules whe
 
 # Firewalls
 ## WAN-TO-DMZ
+_Note_ If there is trouble with the DMZ communicating out of the network, get rid of established enable on rule 1
 `set firewall name WAN-to-DMZ default-action 'drop'`  
 `set firewall name WAN-to-DMZ enable-default-log`  
 > set firewall name WAN-to-DMZ rule 1 action accept  

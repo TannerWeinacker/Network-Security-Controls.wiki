@@ -101,6 +101,19 @@ _Note_ If there is trouble with the DMZ communicating out of the network, get ri
 >set firewall name WAN-to-DMZ rule 10 destination port '80'  
 >set firewall name WAN-to-DMZ rule 10 protocol 'tcp'  
 
+>set firewall name WAN-to-DMZ rule 20 action 'accept'
+>set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'  
+>set firewall name WAN-to-DMZ rule 20 destination port '22'  
+>set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+>set firewall name WAN-to-DMZ rule 20 source address '10.0.17.44'  
+
+> set nat destination rule 10 description   
+> set nat destination rule 10 destination port 80  
+> set nat destination rule 10 inbound-interface eth0  
+> set nat destination rule 10 protocol tcp  
+> set nat destination rule 10 translation address 172.16.50.4 
+> set nat destination rule 10 translation port 80 
+
 ## DMZ-to-WAN
 `set firewall name DMZ-to-WAN default-action 'drop'`  
 `set firewall name DMZ-to-WAN enable-default-log`  

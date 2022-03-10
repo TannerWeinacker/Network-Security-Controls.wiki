@@ -11,3 +11,6 @@ SOURCE: DEVIN PADEN
 ## DHCP on Ubuntu
 https://ubuntu.com/server/docs/network-dhcp  
 DHCP Logging https://nxlog.co/documentation/nxlog-user-guide/dhcpd.html  
+Edit _/etc/dhcp/dhcpd.conf_
+![image](https://user-images.githubusercontent.com/70591825/157570089-cd7d34cc-944b-4b18-987c-ae99586e07d5.png)
+

@@ -27,6 +27,7 @@ _NOTE_ On Windows use this [Link](https://docs.microsoft.com/en-us/windows-serve
 If there is a problem with ssh known keys, you can just `rm /.ssh/known_keys`
 
 OR:  
+
 ssh-keygen.exe  
 type.\id_rsa.pub | ssh user@targetmachine "cat >> ~/.ssh/authorized_keys"  
 

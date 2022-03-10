@@ -7,6 +7,7 @@ In this lab we were tasked with working with NAT destination rules, creating rul
 > set nat destination rule 10 protocol tcp  
 > set nat destination rule 10 translation address 172.16.50.3  
 > set nat destination rule 10 translation port 80  
+LAN-to-DMZ
 ## Configuring Ubuntu 20 using netplan
 You will need to go to /etc/netplan  
 Edit 00-installer-config.yaml  

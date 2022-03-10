@@ -13,4 +13,5 @@ https://ubuntu.com/server/docs/network-dhcp
 DHCP Logging https://nxlog.co/documentation/nxlog-user-guide/dhcpd.html  
 Edit _/etc/dhcp/dhcpd.conf_
 ![image](https://user-images.githubusercontent.com/70591825/157570089-cd7d34cc-944b-4b18-987c-ae99586e07d5.png)
-
+When logging dhcp, you will want to edit the .conf to enable `log-facility local7;`  
+Once this is done, you can want to edit the ryslog by putting local7 infront of the command that is already there.

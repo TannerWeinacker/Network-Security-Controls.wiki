@@ -17,6 +17,7 @@
 * Go to the web01 server we have listed and edit the following file "/etc/rsyslog.d/sec350.conf"
 * You will have to make the sec350.conf file
 * enter the following command _user.notice @172.16.50.5_
+
 ### What this line means
 * user=syslog facility
 * notice=syslog priority
@@ -28,3 +29,6 @@
 ### On log01
 * _sudo tail /var/log/messages_
 * if set up correctly you should see the test log on log01
+### On web01
+* enter the following command _user.notice @172.16.200.10:1514_
+* enter the following command _authpriv.* @172.16.200.10:1514_

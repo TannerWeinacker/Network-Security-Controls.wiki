@@ -26,5 +26,9 @@ Once done, remember to enter the following command!
 _NOTE_ On Windows use this [Link](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement) to generate a ssh key  
 If there is a problem with ssh known keys, you can just `rm /.ssh/known_keys`
 
+OR:  
+ssh-keygen.exe  
+type.\id_rsa.pub | ssh user@targetmachine "cat >> ~/.ssh/authorized_keys"  
+
 ## ryslog.d
 `auth,authpriv.* @172.16.200.10:1514;RYSYLOG_SyslogProtocol23Format`

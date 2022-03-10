@@ -6,6 +6,7 @@
 * To set a host name you will want to be in the configure terminal, to do so type "configure"/"config"
 * Next you will want to use the following command _set system host-name fw1-chosenname_ Make sure to commit, save, and exit
 ## Setting network interfaces
+`set interfaces ethernet ethX IPADDRESS/MASK`
 * If the network interfaces are setup using dhcp enter the following command _delete interfaces ehternet ethX address dhcp_ (Make sure you are in the config terminal)
 * To set an interface description _set interfaces ethernet ethX description "DESCRIPTION"_
 * To set an interface use the following command  _set interfaces ethernet ethX address IPADDRESS/MASK_ (COMMIT SAVE AND EXIT!!)

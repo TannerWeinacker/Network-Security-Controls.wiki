@@ -6,3 +6,4 @@ Welcome to the Network-Security-Controls wiki!
 * [[RIP and Network Firewalls]]
 * [[Firewall traffic & Windows Logging]]
 * [[Port forwarding and Jump Boxes]]
+* [[Wireguard Config]]

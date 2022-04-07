@@ -4,3 +4,7 @@
 ## adding a trusted certificate to windows
 ## signing certificates
 ## configuring nginx for tls
+
+
+https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-nginx-in-ubuntu-18-04
+https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-a-certificate-authority-ca-on-centos-8

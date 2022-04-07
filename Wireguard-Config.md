@@ -7,7 +7,7 @@ Setting up wireguard is a very straightforward process, in this documentation, t
 For this you will want to add an empty tunnel  
 ![image](https://user-images.githubusercontent.com/70591825/162329335-1028ba33-7cfa-4df2-81b8-bf3653b24e83.png)  
 Once the firewall rules are created and the public key is generated, you will want to add it here like this  
-![image](https://user-images.githubusercontent.com/70591825/162329921-f7017e93-970d-41b1-ab04-fe636519b618.png)
+![image](https://user-images.githubusercontent.com/70591825/162329921-f7017e93-970d-41b1-ab04-fe636519b618.png)  
 You will also need to specify the allowed Ips and the Endpoint on the peer. Once this is done you should be able to activate your tunnel and connect through the VPN
 ## Edge Firewall Config
 ### Setting Zone-Policy

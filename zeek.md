@@ -1,0 +1,1 @@
+sudo echo 'export PATH=$PATH:/opt/zeek/bin' >> .profile

@@ -12,7 +12,10 @@ Take the .csr cert and move it to the CA
 ## adding a trusted certificate to windows
 `certutil -addstore -f "ROOT" <FileLocation>`
 ## signing certificates
+`openssl x509 -req -in hostname.csr -signing hostname.key -out hostname.crt`  
+Take this and put it back on the nginx box. 
 ## configuring nginx for tls
+`sudo nano /etc/nginx/sites-available/default`    
 ![image](https://user-images.githubusercontent.com/70591825/163690209-4e624a4a-9fb8-4802-81c4-ab5e5311ebaf.png)
 
 

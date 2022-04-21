@@ -9,3 +9,4 @@ Welcome to the Network-Security-Controls wiki!
 * [[Wireguard Config]]
 * [[ CA ]]
 * [[zeek]]
+* [[log visualization]]

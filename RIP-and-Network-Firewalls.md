@@ -85,7 +85,7 @@ There was not a lot of trouble for this lab, figuring out the firewall rules whe
 >set zone-policy zone LAN from DMZ firewall name 'DMZ-TO-LAN'  
 >set zone-policy zone LAN from WAN firewall name 'WAN-TO-LAN'  
 >set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'  
->set zone-policy zone WAN from LAN firewall name 'WAN-TO-LAN'  
+>set zone-policy zone WAN from LAN firewall name 'LAN-TO-WAN'  
 
 # Firewalls
 ## WAN-TO-DMZ

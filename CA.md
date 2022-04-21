@@ -7,7 +7,7 @@
 
 Take the .csr cert and move it to the CA  
 
-`openssl x509 -req -in hostname.csr -signing hostname.key -out hostname.crt`  
+`openssl x509 -req -in hostname.csr -signkey hostname.key -out hostname.crt`  
 ## creation of client keys and csr's for nginx
 ## adding a trusted certificate to windows
 `certutil -addstore -f "ROOT" <FileLocation>`

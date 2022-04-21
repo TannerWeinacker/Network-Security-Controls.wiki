@@ -36,6 +36,7 @@ The following command will show you the history of all PowerShell sessions on th
 Once that is installed, enter the following command  
 `install-ADDSDomainController -DomainName bojack.local -Credentials (Get-Credential)`
 ### Installing DNS Services
+Install-WindowsFeature DNS
 
 ## Winbeatlog
 On Graylog `System > Inputs > Select Beats > Launch new input`  
